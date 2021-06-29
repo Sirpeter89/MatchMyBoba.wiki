@@ -12,6 +12,7 @@
     * the user can specify if they like fruit teas
     * the user can specify gender preference
 * After selecting preferences a logged in user can enter their personal details on a form (name, city location, age)
+    * the user must be at least 18 in order to submit the form, or will be prompted that they must be at least 18
 * A user that's in the process of sign up can also add a profile image
 * The user will be able to select if they want to display optional fields these would be:
     * height
