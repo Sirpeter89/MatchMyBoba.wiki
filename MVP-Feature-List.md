@@ -20,7 +20,6 @@
 			
 # 2. Suggestions
 * A logged in user will be able to view potential matching suggestions with similar boba interests
-    * A logged in user can select their distance preferences for potential matches
     * A logged in user will be see these individual people one at a time as they go through their match suggestions 
 * A logged in user will be able to accept each suggested user 
 * A logged in user will be able to deny each suggested user
@@ -41,3 +40,6 @@
 * If matched users are found to be within a certain distance from one another, less than 20 miles:
     * potential meetup locations will be suggested
     * These meet up locations will be suggested boba stores that are within 10 miles from each user
+
+# 6. Bonus: Distance/Location preference
+* A logged in user can select their distance preferences for potential matches
