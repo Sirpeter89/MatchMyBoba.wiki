@@ -7,9 +7,9 @@
 * Sign-up page will display a sign-up form
 
 ```/```
-Home Page
-* If the user is not authenticated and not logged-in, the home splash page will be displayed
-* If the user is authenticated and logged-in, the users profile page will be displayed
+* Home Page
+    * If the user is not authenticated and not logged-in, the home splash page will be displayed
+    * If the user is authenticated and logged-in, the users profile page will be displayed
 
 ```/profile/edit```
 * Profile editing page
