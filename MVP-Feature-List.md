@@ -11,6 +11,7 @@
     * the user can specify if they are lactose intolerance
     * the user can specify if they like fruit teas
 * After selecting preferences a logged in user can enter their personal details on a form (name, city location, age)
+* A user that's in the process of sign up can also add a profile image
 * The user will be able to select if they want to display optional fields these would be:
     * height
     * lactose intolerance
