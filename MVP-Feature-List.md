@@ -1,7 +1,10 @@
 > Match my boba is a dating application that matches users based on boba preferences
 
 # 1. User Profiles
+* A logged out user can log-in
 * A logged out/new user can sign up and create a personal profile:
+    * A logged in user can enter their personal details on a form (name, city location, age)
+        * the user must be at least 18 in order to submit the form, or will be prompted that they must be at least 18
     * the user can select their favorite boba tastes through a series of pages and radio buttons:
     * the user can select their favorite tea flavor
     * the user can select their favorite sugar level
@@ -11,8 +14,6 @@
     * the user can specify if they are lactose intolerance
     * the user can specify if they like fruit teas
     * the user can specify gender preference
-* After selecting preferences a logged in user can enter their personal details on a form (name, city location, age)
-    * the user must be at least 18 in order to submit the form, or will be prompted that they must be at least 18
 * A user that's in the process of sign up can also add a profile image
 * The user will be able to select if they want to display optional fields these would be:
     * height
