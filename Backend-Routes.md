@@ -10,6 +10,7 @@
 ```DELETE /api/user```
 * Removes user
 
+-------------------------
 
 ```GET /api/preferences```
 * Grabs user preferences
@@ -20,6 +21,7 @@
 ```PATCH /api/preferences```
 * Entirely updates user preferences
 
+-------------------------
 
 ```GET /api/sideInformation```
 * grabs all of users side information
@@ -35,11 +37,15 @@
 ```GET /api/potentialMatches```
 * grabs all of users potential matches
 
+-------------------------
+
 ```POST /api/potentialMatches```
 * creates all of users potential matches
 
 ```DELETE /api/potentialMatches```
 * deletes all of users potential matches
+
+-------------------------
 
 
 ```GET /api/matches```
@@ -50,6 +56,8 @@
 
 ```DELETE /api/matches```
 * deletes all of users matches
+
+-------------------------
 
 
 ```GET /api/messages```
