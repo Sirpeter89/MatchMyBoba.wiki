@@ -19,49 +19,34 @@
 * Creates user preferences
 
 ```PATCH /api/preferences```
-* Entirely updates user preferences
+* Updates user preferences
 
 -------------------------
 
-```GET /api/sideInformation```
-* grabs all of users side information
-
-```POST /api/sideInformation```
-* creates users side information
-
-```PUT /api/sideInformation```
-* updates all of users side information
-
-```DELETE /api/sideInformation```
-* deletes all of users side information
 ```GET /api/potentialMatches```
 * grabs all of users potential matches
 
--------------------------
+```POST /api/potentialMatch```
+* creates users potential match
 
-```POST /api/potentialMatches```
-* creates all of users potential matches
-
-```DELETE /api/potentialMatches```
-* deletes all of users potential matches
+```DELETE /api/potentialMatch```
+* deletes users potential match
 
 -------------------------
-
 
 ```GET /api/matches```
 * Grabs all of users matches
 
-```POST /api/matches```
-* creates all of users matches
+```POST /api/match```
+* creates users match
 
-```DELETE /api/matches```
-* deletes all of users matches
+```DELETE /api/match```
+* deletes users match
 
 -------------------------
-
 
 ```GET /api/messages```
 * Grabs all of users messages to another user
 
 ```POST /api/messages```
-* creates all of users messages to another user
+* creates message to another user
