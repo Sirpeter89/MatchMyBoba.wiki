@@ -4,7 +4,6 @@
 * A logged out user can log-in
 * A logged out/new user can sign up and create a personal profile:
     * A logged in user can enter their personal details on a form (name, city location, age)
-        * the user must be at least 18 in order to submit the form, or will be prompted that they must be at least 18
     * the user can select their favorite boba tastes through a series of pages and radio buttons:
     * the user can select their favorite tea flavor
     * the user can select their favorite sugar level
@@ -15,10 +14,6 @@
     * the user can specify if they like fruit teas
     * the user can specify gender preference
 * A user that's in the process of sign up can also add a profile image
-* The user will be able to select if they want to display optional fields these would be:
-    * height
-    * lactose intolerance
-    * whether they like fruit teas
 			
 # 2. Suggestions
 * A logged in user will be able to view potential matching suggestions with similar boba interests
@@ -31,7 +26,7 @@
 # 3. Matches 
 * A logged in user will be able to view their matches similar to a friend list
 * A logged in user will be able to remove their matches if they either accepted another user by mistake or a conversation doesn’t go as they planned
-    * Once matched or removed, logged in users will no longer see that particular matched/removed person on their matching suggestions
+    * Once matched or removed, logged in users will no longer see that particular matched/removed person on their matching suggestions WIP
 
 # 4. Chatting
 * A logged in user will be able to chat with users that they have matched with
